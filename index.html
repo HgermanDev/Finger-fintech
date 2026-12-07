@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FINGER — painel de gerenciamento financeiro pessoal.">
+  <title>Visão geral | FINGER</title>
+  <link rel="stylesheet" href="css/tailwind.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="min-h-screen lg:grid lg:grid-cols-[248px_minmax(0,1fr)]">
+    <aside class="sidebar flex flex-col gap-6 p-5 lg:sticky lg:top-0 lg:h-screen lg:p-6" aria-label="Menu principal">
+      <a href="#inicio" class="flex items-center gap-3 brand">
+        <img src="assets/logo.svg" width="42" height="42" alt="">
+        <div><span class="brand-name block">FINGER<span class="accent">.</span></span><span class="brand-sub block">FINANCEIRO GERENCIADOR</span></div>
+      </a>
+      <nav aria-label="Seções do painel" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-1 gap-2">
+        <a class="nav-item active" href="#inicio" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg>Visão geral</a>
+        <a class="nav-item" href="#movimentacoes"><svg class="icon" aria-hidden="true"><use href="#i-swap"/></svg>Movimentações</a>
+        <a class="nav-item" href="#contas"><svg class="icon" aria-hidden="true"><use href="#i-card"/></svg>Contas e cartões</a>
+        <a class="nav-item" href="#objetivos"><svg class="icon" aria-hidden="true"><use href="#i-target"/></svg>Objetivos</a>
+      </nav>
+      <div class="hidden lg:block mt-auto sidebar-note"><span class="accent font-semibold">Seu dinheiro, suas decisões.</span><p class="mt-2 text-xs leading-relaxed">Acompanhe suas finanças em um único lugar.</p></div>
+    </aside>
+    <main id="inicio" class="min-w-0 px-4 py-6 sm:px-7 lg:px-9 lg:py-8">
+      <header class="flex flex-wrap items-center justify-between gap-4 mb-7">
+        <div><p class="eyebrow">PAINEL FINANCEIRO</p><h1 class="text-3xl font-bold mt-1">Visão geral</h1><p class="muted mt-1 text-sm">Acompanhe sua saúde financeira neste mês.</p></div>
+        <div class="flex items-center gap-3"><span class="period flex items-center gap-2"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg>Dezembro de 2026</span><span class="avatar" aria-label="Perfil demonstrativo">F</span></div>
+      </header>
+      <section aria-label="Resumo financeiro" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-4 mb-6">
+        <article class="panel balance p-5"><div class="flex justify-between items-center gap-2"><p class="text-sm">Saldo disponível</p><svg class="icon metric-icon" aria-hidden="true"><use href="#i-wallet"/></svg></div><p class="metric mt-4">R$ 5.840,00</p><p class="text-xs mt-2">Saldo consolidado das suas contas</p></article>
+        <article class="panel p-5"><div class="flex justify-between items-center gap-2"><p class="muted text-sm">Receitas do mês</p><span class="metric-badge income"><svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></span></div><p class="metric mt-3">R$ 4.500,00</p><p class="muted text-xs mt-2">Total de entradas em dezembro</p></article>
+        <article class="panel p-5 sm:col-span-2 xl:col-span-1"><div class="flex justify-between items-center gap-2"><p class="muted text-sm">Despesas do mês</p><span class="metric-badge expense"><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></span></div><p class="metric mt-3">R$ 2.160,00</p><p class="muted text-xs mt-2">48% das receitas comprometidas</p></article>
+      </section>
+      <div class="grid grid-cols-1 xl:grid-cols-[minmax(0,1.55fr)_minmax(0,1fr)] gap-5 mb-5">
+        <section class="panel p-5 sm:p-6" aria-labelledby="fluxo-title">
+          <div class="flex flex-wrap items-start justify-between gap-3"><div><h2 id="fluxo-title" class="section-title">Fluxo de caixa</h2><p class="muted text-xs mt-1">Receitas e despesas dos últimos seis meses</p></div><div class="flex gap-3 text-xs muted"><span class="flex items-center gap-1"><i class="legend revenue"></i>Receitas</span><span class="flex items-center gap-1"><i class="legend spending"></i>Despesas</span></div></div>
+          <div class="chart mt-6" role="img" aria-label="Gráfico de receitas e despesas, julho 3.600 e 2.400 reais; agosto 4.100 e 2.800; setembro 3.900 e 2.600; outubro 4.400 e 3.100; novembro 4.200 e 2.500; dezembro 4.500 e 2.160.">
+            <div class="axis"><span>5 mil</span><span>4 mil</span><span>3 mil</span><span>2 mil</span><span>1 mil</span><span>0</span></div>
+            <div class="plot"><div class="bars"><div class="bar-group"><div class="bar revenue h-[72%]"></div><div class="bar spending h-[48%]"></div></div><div class="bar-group"><div class="bar revenue h-[82%]"></div><div class="bar spending h-[56%]"></div></div><div class="bar-group"><div class="bar revenue h-[78%]"></div><div class="bar spending h-[52%]"></div></div><div class="bar-group"><div class="bar revenue h-[88%]"></div><div class="bar spending h-[62%]"></div></div><div class="bar-group"><div class="bar revenue h-[84%]"></div><div class="bar spending h-[50%]"></div></div><div class="bar-group"><div class="bar revenue h-[90%]"></div><div class="bar spending h-[43.2%]"></div></div></div><div class="months"><span>Jul</span><span>Ago</span><span>Set</span><span>Out</span><span>Nov</span><span>Dez</span></div></div>
+          </div>
+        </section>
+        <section id="contas" class="panel p-5 sm:p-6" aria-labelledby="contas-title"><h2 id="contas-title" class="section-title">Minhas contas</h2><p class="muted text-xs mt-1">Saldo por conta financeira</p>
+          <ul class="divide-list mt-4"><li class="flex items-center gap-3 py-3"><span class="account-icon"><svg class="icon" aria-hidden="true"><use href="#i-wallet"/></svg></span><div class="min-w-0 flex-1"><p class="font-semibold text-sm">Conta corrente</p><p class="muted text-xs mt-1">Disponível</p></div><span class="font-semibold text-sm">R$ 3.340,00</span></li><li class="flex items-center gap-3 py-3"><span class="account-icon"><svg class="icon" aria-hidden="true"><use href="#i-target"/></svg></span><div class="flex-1"><p class="font-semibold text-sm">Poupança</p><p class="muted text-xs mt-1">Reserva financeira</p></div><span class="font-semibold text-sm">R$ 2.000,00</span></li><li class="flex items-center gap-3 py-3"><span class="account-icon"><svg class="icon" aria-hidden="true"><use href="#i-card"/></svg></span><div class="flex-1"><p class="font-semibold text-sm">Carteira</p><p class="muted text-xs mt-1">Dinheiro disponível</p></div><span class="font-semibold text-sm">R$ 500,00</span></li></ul>
+          <div class="summary flex items-center justify-between gap-2 mt-3 p-3"><span class="muted text-xs">Saldo consolidado</span><strong class="text-sm">R$ 5.840,00</strong></div>
+        </section>
+      </div>
+      <div class="grid grid-cols-1 xl:grid-cols-[minmax(0,1.55fr)_minmax(0,1fr)] gap-5">
+        <section id="movimentacoes" class="panel p-5 sm:p-6" aria-labelledby="mov-title"><h2 id="mov-title" class="section-title">Últimas movimentações</h2><p class="muted text-xs mt-1 mb-4">Registros recentes das suas finanças</p>
+          <div class="overflow-x-auto"><table class="w-full text-left text-sm"><thead><tr><th scope="col">Descrição</th><th scope="col" class="hidden sm:table-cell">Categoria</th><th scope="col" class="text-right">Valor</th></tr></thead><tbody><tr><td><strong>Salário</strong><span class="block muted text-xs mt-1">05 dez.</span></td><td class="hidden sm:table-cell muted">Receita</td><td class="text-right positive font-semibold whitespace-nowrap">+ R$ 4.500,00</td></tr><tr><td><strong>Supermercado</strong><span class="block muted text-xs mt-1">06 dez.</span></td><td class="hidden sm:table-cell muted">Alimentação</td><td class="text-right negative font-semibold whitespace-nowrap">− R$ 380,00</td></tr><tr><td><strong>Energia elétrica</strong><span class="block muted text-xs mt-1">06 dez.</span></td><td class="hidden sm:table-cell muted">Moradia</td><td class="text-right negative font-semibold whitespace-nowrap">− R$ 180,00</td></tr><tr><td><strong>Mensalidade</strong><span class="block muted text-xs mt-1">07 dez.</span></td><td class="hidden sm:table-cell muted">Educação</td><td class="text-right negative font-semibold whitespace-nowrap">− R$ 900,00</td></tr></tbody></table></div>
+        </section>
+        <section id="objetivos" class="panel p-5 sm:p-6" aria-labelledby="goal-title"><h2 id="goal-title" class="section-title">Objetivos financeiros</h2><p class="muted text-xs mt-1">Acompanhe o progresso das suas metas</p><div class="mt-6"><div class="flex justify-between gap-2 text-sm"><strong>Reserva de emergência</strong><span class="accent font-semibold">40%</span></div><progress class="w-full mt-3" value="2000" max="5000" aria-label="Reserva de emergência: 40%"></progress><p class="muted text-xs mt-2">R$ 2.000,00 de R$ 5.000,00</p></div><div class="mt-6"><div class="flex justify-between gap-2 text-sm"><strong>Viagem</strong><span class="accent font-semibold">25%</span></div><progress class="w-full mt-3" value="1000" max="4000" aria-label="Viagem: 25%"></progress><p class="muted text-xs mt-2">R$ 1.000,00 de R$ 4.000,00</p></div><p class="summary muted text-xs mt-6 p-3">Planeje suas próximas conquistas e acompanhe cada etapa.</p></section>
+      </div>
+      <footer class="muted text-xs mt-6">FINGER • Projeto acadêmico FIAP • Dados fictícios para demonstração.</footer>
+    </main>
+  </div>
+  <svg xmlns="http://www.w3.org/2000/svg" class="icon-library" aria-hidden="true">
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10h-6v-6H9v6H3z"/></symbol>
+    <symbol id="i-swap" viewBox="0 0 24 24"><path d="M3 8h17m-5-5 5 5-5 5M21 16H4m5-5-5 5 5 5"/></symbol>
+    <symbol id="i-card" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 10h18M7 15h4"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-wallet" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="15" rx="3"/><path d="M3 8h15m3 4h-6v4h6"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5m-6 6 6-6 6 6"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14m-6-6 6 6 6-6"/></symbol>
+  </svg>
+</body>
+</html>

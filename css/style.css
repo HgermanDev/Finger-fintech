@@ -1,0 +1,42 @@
+/* Identidade visual FINGER. Layout e responsividade: utilitários Tailwind. */
+:root { color-scheme: dark; --bg:#151c25; --sidebar:#1b2532; --panel:#202b39; --line:#344253; --text:#f1f4f8; --muted:#a7b5c5; --accent:#ff9954; --green:#76d8b2; --red:#ff9d9d; }
+html { scroll-behavior:smooth; }
+body { margin:0; background:var(--bg); color:var(--text); font-family:system-ui,-apple-system,"Segoe UI",sans-serif; }
+.sidebar { background:var(--sidebar); border-bottom:1px solid var(--line); }
+.brand { color:var(--text); text-decoration:none; }
+.brand-name { font-size:1.5rem; font-weight:850; letter-spacing:.08em; line-height:1; }
+.brand-sub { font-size:.57rem; font-weight:650; letter-spacing:.08em; margin-top:5px; color:var(--muted); }
+.accent { color:var(--accent); } .muted { color:var(--muted); }
+.nav-item { display:flex; align-items:center; gap:9px; min-width:0; padding:11px 10px; border-radius:8px; color:var(--muted); text-decoration:none; font-size:.82rem; font-weight:550; }
+.nav-item:hover,.nav-item:focus-visible { color:var(--text); background:#2a3949; }
+.nav-item.active { color:var(--accent); background:#3b302c; }
+.sidebar-note { border-top:1px solid var(--line); padding-top:16px; color:var(--muted); }
+.icon { width:20px; height:20px; flex:none; fill:none; stroke:currentColor; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; }
+.icon-library { position:absolute; width:0; height:0; overflow:hidden; }
+.eyebrow { color:var(--accent); font-weight:700; letter-spacing:.13em; font-size:.68rem; }
+.period { color:var(--muted); border:1px solid var(--line); border-radius:8px; padding:9px 12px; font-size:.75rem; }
+.avatar { display:grid; place-items:center; width:36px; height:36px; border-radius:50%; background:#39495b; color:var(--text); font-weight:750; }
+.panel { background:var(--panel); border:1px solid var(--line); border-radius:13px; min-width:0; }
+.balance { background:#f6a165; color:#22232a; border-color:#f6a165; }
+.metric { font-size:clamp(1.45rem,2.5vw,1.9rem); font-weight:750; letter-spacing:-.035em; font-variant-numeric:tabular-nums; }
+.metric-icon { width:24px; height:24px; }
+.metric-badge,.account-icon { display:grid; place-items:center; width:36px; height:36px; border-radius:9px; flex:none; background:#314052; color:var(--accent); }
+.income { background:#28463e; color:var(--green); } .expense { background:#49373d; color:var(--red); }
+.section-title { font-size:1.05rem; font-weight:700; }
+.chart { display:grid; grid-template-columns:37px minmax(0,1fr); gap:8px; }
+.axis { height:168px; display:flex; flex-direction:column; justify-content:space-between; text-align:right; color:var(--muted); font-size:.65rem; }
+.bars { height:168px; display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:4px; background:repeating-linear-gradient(to top,var(--line) 0px,var(--line) 1px,transparent 1px,transparent 20%); border-top:1px solid var(--line); }
+.bar-group { display:flex; align-items:flex-end; justify-content:center; gap:4px; }
+.bar { width:34%; max-width:26px; border-radius:4px 4px 0 0; }
+.revenue { background:#f6a165; } .spending { background:#7289a3; }
+.legend { width:9px; height:9px; border-radius:2px; display:inline-block; }
+.months { display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); text-align:center; color:var(--muted); font-size:.68rem; margin-top:8px; }
+.divide-list li+li { border-top:1px solid var(--line); }
+.summary { background:#19232f; border-radius:8px; }
+th,td { padding:12px 0; border-bottom:1px solid var(--line); } th { color:var(--muted); font-size:.72rem; font-weight:600; } td:first-child,th:first-child { padding-right:10px; } tbody tr:last-child td { border-bottom:0; }
+.positive { color:var(--green); } .negative { color:var(--red); }
+progress { height:8px; appearance:none; border:0; border-radius:10px; background:#364658; overflow:hidden; accent-color:var(--accent); }
+progress::-webkit-progress-bar { background:#364658; } progress::-webkit-progress-value { background:var(--accent); border-radius:10px; } progress::-moz-progress-bar { background:var(--accent); border-radius:10px; }
+a:focus-visible { outline:2px solid var(--accent); outline-offset:3px; } section { scroll-margin-top:20px; }
+@media (min-width:1024px) { .sidebar { border-bottom:0; border-right:1px solid var(--line); } }
+@media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
